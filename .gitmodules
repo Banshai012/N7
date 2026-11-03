@@ -34,3 +34,6 @@
 [submodule "Annee 2/Controle_Apprentissage"]
 	path = Annee 2/Controle_Apprentissage
 	url = https://github.com/Banshai012/Controle_Apprentissage.git
+[submodule "Annee 3/idss-f1-strategy-support"]
+	path = Annee 3/idss-f1-strategy-support
+	url = https://github.com/basiaseweryn/idss-f1-strategy-support
