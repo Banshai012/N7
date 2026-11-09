@@ -41,6 +41,12 @@ git clone --recurse-submodules https://github.com/Banshai012/N7.git
 | `Projet_Donnee_Reparties/`, `Projet_Intergiciel/Projet_Donnee_Reparties/` *(submodule, projet de groupe — dépôt de [AchilleTheux](https://github.com/AchilleTheux/Projet_Donnee_Reparties))* | Systèmes distribués : agents mobiles en RMI |
 | `TimeScrimble/` *(submodule, projet de groupe — dépôt de [hocinemediani](https://github.com/hocinemediani/TimeScrimble))* | Application de planification (Java/Maven) |
 
+## Année 3 (semestre 9–10, échange à l'UPC Barcelone)
+
+| Dossier | Contenu |
+|---|---|
+| `IDSS/idss-f1-strategy-support/` *(submodule, projet de groupe — dépôt de [basiaseweryn](https://github.com/basiaseweryn/idss-f1-strategy-support))* | Cours IDSS (Intelligent Decision Support Systems) : système d'aide à la décision pour la stratégie d'arrêts aux stands en Formule 1 (données FastF1) |
+
 ## Lien direct — N7OS
 
 Le mini OS développé pour le Projet Systèmes est aussi publié séparément : **https://github.com/Banshai012/N7OS**
