@@ -37,3 +37,6 @@
 [submodule "Annee 3/idss-f1-strategy-support"]
 	path = Annee 3/IDSS/idss-f1-strategy-support
 	url = https://github.com/basiaseweryn/idss-f1-strategy-support
+[submodule "Annee 3/DL-Lab1"]
+	path = Annee 3/DL-Lab1
+	url = https://github.com/milanvandeneede123-cell/DL-Lab1.git
